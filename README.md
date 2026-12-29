@@ -11,15 +11,16 @@ This project focuses on analyzing Amazon sales data using Microsoft Power BI. Th
 
 3. Key Performance Indicators (KPIs) and Formulas
 
-KPI| Formula| Result
-Total Sales| SUM(Total Sales)| ₹155,789,893.89
-Total Profit| SUM(Total Profit)| ₹33,167,008
-Total Orders| DISTINCTCOUNT(Order ID)| 10,000
-Total Units| SUM(Quantity)| 24,926
-Average Order Value (AOV)| Total Sales / Total Orders| ₹15,578.99
-Profit Margin| (Total Profit / Total Sales) × 100| 21.29%
-Return Rate| (Returned Orders / Total Orders) × 100| 4.85%
-Cancellation Rate| (Cancelled Orders / Total Orders) × 100| 5.00%
+| KPI | Formula | Result |
+|---|---|---:|
+| Total Sales | SUM(Total Sales) | ₹155,789,893.89 |
+| Total Profit | SUM(Total Profit) | ₹33,167,008 |
+| Total Orders | DISTINCTCOUNT(Order ID) | 10,000 |
+| Total Units | SUM(Quantity) | 24,926 |
+| Average Order Value | Total Sales / Total Orders | ₹15,578.99 |
+| Profit Margin | (Total Profit / Total Sales) × 100 | 21.29% |
+| Return Rate | (Returned Orders / Total Orders) × 100 | 4.85% |
+| Cancellation Rate | (Cancelled Orders / Total Orders) × 100 | 5.00% |
 
 4. Dashboard Visualizations
 
