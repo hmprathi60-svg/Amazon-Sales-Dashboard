@@ -72,3 +72,17 @@ The Amazon Sales Dashboard provides a clear overview of sales performance and bu
 - The dashboard does not provide real-time sales updates.
 - Insights are limited to the information available in the dataset.
 - Future business performance cannot be predicted from this dashboard alone.
+
+Findings
+1. The dashboard provides an overall understanding of Amazon India's sales and profit performance.
+2. Category-wise analysis helps identify the product categories generating higher sales and profit.
+3. Monthly sales analysis helps understand sales trends and changes in business performance.
+4. Order status analysis provides insights into delivered, returned, shipped and cancelled orders.
+5. Product-wise and payment method analysis helps understand top-selling products and customer payment preferences.
+
+Recommendations
+1. Amazon should focus on improving sales in product categories with lower sales performance.
+2. The company should promote top-selling products to increase sales and revenue.
+3. Amazon should identify the reasons for product returns and take steps to reduce them.
+4. The company should improve order processing and delivery services to reduce order cancellations.
+5. Amazon should regularly monitor sales and profit performance to improve business decisions and customer satisfaction.
